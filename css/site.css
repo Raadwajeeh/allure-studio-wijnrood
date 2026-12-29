@@ -270,6 +270,7 @@ body:has(.kop.weg) aside{top:24px}aside h2{font-size:30px}aside p{margin:0}.bel+
 /* De openingstijden staan op de afspraakpagina al vlak boven de voet */
 [data-pagina=contact] .voet-uren{display:none}[data-pagina=contact] .voet .wrap{grid-template-columns:auto 1fr 1.5fr}
 .voet h2{font-size:22px;font-variation-settings:"opsz" 11;margin-bottom:14px}.voet p{margin:0 0 6px}.voet a{display:inline-block;padding:3px 0}.snel{columns:2;column-gap:28px}.snel h2{column-span:all}.snel p{break-inside:avoid}
+.voet .maker{grid-column:1/-1;margin:0;font-size:16px}
 .voet .bedrijf:not([hidden]){grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 30px;max-width:none;margin:8px 0 0;padding-top:22px;border-top:1px solid var(--wijn-licht);font-size:16px;color:var(--op-wijn)}
 .vast,.kop nav .meer{display:none}
 

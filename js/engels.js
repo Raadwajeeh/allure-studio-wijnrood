@@ -67,6 +67,7 @@ const EN_PAGINA = {
  "t64": "From Chayennah’s review on Treatwell, June 2026, translated from Dutch",
  "t70": "House rules and questions",
  "t71": "Hygiene and products",
+  "t199": "<a href=\"https://raadwajeeh.com/en/\">Website by RaadWajeeh Digital</a>",
  "t72": "Welcome, also if you are new here",
  "t73": "I’m Loredana. In my home salon in Assen I take my time for your nails, from quiet naturals to bold nail art. <a href=\"#over\">Read more about me</a>",
  "t74": "Rather pick a time right away? You can also do that on <a href=\"https://widget.treatwell.nl/salon/allure-studio/\" target=\"_blank\" rel=\"noopener\">Treatwell</a>.",
